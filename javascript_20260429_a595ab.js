@@ -34,7 +34,7 @@ function textToAsciiArt(text) {
     let result = '';
     const letters = upperText.split('');
     
-    // Создаем 5 строк для каждой буквы
+    // 5 строк для каждой буквы
     for (let row = 0; row < 5; row++) {
         let line = '';
         for (let letter of letters) {
